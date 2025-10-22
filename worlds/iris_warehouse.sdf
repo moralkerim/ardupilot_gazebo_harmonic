@@ -41,7 +41,7 @@
         </gz-gui>
         <engine>ogre2</engine>
         <scene>scene</scene>
-        <ambient_light>0.4 0.4 0.4</ambient_light>
+        <ambient_light>0.8 0.8 0.8</ambient_light>
         <background_color>0.8 0.8 0.8</background_color>
         <camera_pose>6 0 6 0 0.5 3.14</camera_pose>
       </plugin>
@@ -285,7 +285,7 @@
         <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Rescue Randy Sitting</uri>
     </include> -->
 
-    <include>
+    <!-- <include>
         <pose degrees="true">-9.0 -6.21 5.0 0 51.5 -180</pose>
         <static>true</static>
         <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/16-Bit Thermal Camera</uri>
@@ -307,7 +307,7 @@
         <pose>-9.04 -6.04 4.97 0 51.5 -180</pose>
         <static>true</static>
         <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Depth Camera</uri>
-    </include>
+    </include> -->
 
     <!-- uniform temperature object for comparison against rescue randy's heat signature -->
     <model name="uniform_temp_box">
